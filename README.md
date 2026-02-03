@@ -5,7 +5,7 @@
 <script>
 
 var link=window.location.href.split('#');
-window.location='http://click.ginrutin.space'+link[1];
+window.location='http://click.ginrutin.space/#'+link[1];
 </script>
 </body>
 </html>
